@@ -12,30 +12,22 @@ MATLAB and Simulink Student Competitions – MathWorks
 ## Week 1 Objective
 Create a GitHub repository and record baseline results.
 
-## Learning Areas
-- Python fundamentals
-- Programming logic
-- Data literacy
-- Introduction to MATLAB and Simulink
+## Initial Skill Assessment
 
-## Baseline Assessment
-
-| Skill | Initial Level |
+| Skill | Current Status |
 |---|---|
-| Python fundamentals | To be assessed |
-| Programming logic | To be assessed |
-| Data literacy | To be assessed |
-| MATLAB knowledge | To be assessed |
+| Python fundamentals | Not formally assessed |
+| Programming logic | Not formally assessed |
+| Data literacy | Not formally assessed |
+| MATLAB knowledge | Beginner / To be explored |
 
-## Activities Completed
-- Repository creation
-- Initial skill assessment
-
-## Learning Outcomes
-To be updated after completing the baseline assessment.
+## Week 1 Progress
+- GitHub repository created.
+- Baseline quiz skipped.
+- Initial learning documentation prepared.
 
 ## Next Steps
-- Practise Python fundamentals.
-- Solve basic programming exercises.
-- Explore MATLAB and Simulink.
-- Update weekly progress.
+- Explore Python fundamentals.
+- Practise basic programming.
+- Learn MATLAB basics.
+- Explore Simulink.
